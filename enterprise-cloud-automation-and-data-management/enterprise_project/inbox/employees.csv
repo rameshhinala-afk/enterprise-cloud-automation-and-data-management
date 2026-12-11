@@ -1,0 +1,6 @@
+name,department,email,salary
+Asha Rao,engineering,asha@example.com,85000
+John Smith,finance,john@example.com,72000
+Maria Garcia,engineering,maria@example.com,91000
+Wei Chen,sales,wei@example.com,66000
+Bad Record,sales,not-an-email,50000
